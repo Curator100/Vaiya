@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Choose Your Path</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      text-align: center;
+    }
+    button {
+      padding: 15px 30px;
+      margin: 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #444;
+      color: white;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #666;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Choose One</h1>
+  <button onclick="goRandom()">Option 1</button>
+  <button onclick="goRandom()">Option 2</button>
+</div>
+
+<script>
+  function goRandom() {
+    const links = [
+      "https://caretutors.com/job/list",
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ];
+    
+    const randomIndex = Math.floor(Math.random() * links.length);
+    window.location.href = links[randomIndex];
+  }
+</script>
+
+</body>
+</html>
